@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TestAce – Smart Mock Test Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION BAR
+  ═══════════════════════════════════════ -->
+  <nav id="nb">
+    <a href="#" class="logo">
+      <div class="logo-ic">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" width="20" height="20">
+          <polygon points="12 2 2 7 12 12 22 7"/>
+          <polyline points="2 17 12 22 22 17"/>
+          <polyline points="2 12 12 17 22 12"/>
+        </svg>
+      </div>
+      <span class="logo-nm">Test<em>Ace</em></span>
+    </a>
+
+    <ul class="nav-ul">
+      <li><a href="#home" class="act">Home</a></li>
+      <li><a href="#pricing">Enroll in Test Series</a></li>
+      <li><a href="#tests">Test Section</a></li>
+      <li><a href="#live">Live Quizzes</a></li>
+      <li><a href="#pyq">PYQ Papers</a></li>
+      <li><a href="#tests" class="nav-start">&#9654; Start Test</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="nav-login">Login / Sign Up</button>
+      <button class="ham" id="ham" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mob-menu" id="mm">
+    <a href="#home">Home</a>
+    <a href="#pricing">Enroll in Test Series</a>
+    <a href="#tests">Test Section</a>
+    <a href="#live">Live Quizzes</a>
+    <a href="#pyq">PYQ Papers</a>
+    <a href="#tests" class="nav-start">&#9654; Start Test</a>
+    <button class="nav-login btn mob-login-btn">Login / Sign Up</button>
+  </div>
+
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+  ═══════════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-l">
+      <div class="hero-badge">India's #1 Mock Test Platform</div>
+      <h1>Boost Your Exam Prep with <em>Smart Mock Tests</em></h1>
+      <p class="hero-sub">
+        AI-powered analysis, real exam interface, and detailed performance tracking —
+        everything you need to crack JEE, NEET, UPSC and more competitive exams.
+      </p>
+      <div class="hero-cta">
+        <a href="#tests" class="btn btn-prime">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          Start Test Now
+        </a>
+        <a href="#pricing" class="btn btn-ghost">Enroll in Test Series</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="n">12<em>L+</em></div><div class="l">Students</div></div>
+        <div class="stat"><div class="n">50<em>K+</em></div><div class="l">Questions</div></div>
+        <div class="stat"><div class="n">98<em>%</em></div><div class="l">Satisfaction</div></div>
+        <div class="stat"><div class="n">500<em>+</em></div><div class="l">Expert Tests</div></div>
+      </div>
+    </div>
+
+    <!-- Hero Dashboard Graphic -->
+    <div class="hero-r">
+      <div class="hc-grid">
+        <div class="hc hc-wide">
+          <div class="hc-icon" style="background:rgba(0,201,167,.18)">&#128202;</div>
+          <div>
+            <h4>Your Performance Dashboard</h4>
+            <div class="sb-row"><span>Physics</span><span class="sb-pct teal">82%</span></div>
+            <div class="sb"><div class="sb-fill" style="--w:82%;background:linear-gradient(90deg,var(--teal),var(--blue))"></div></div>
+            <div class="sb-row"><span>Chemistry</span><span class="sb-pct amber">67%</span></div>
+            <div class="sb"><div class="sb-fill" style="--w:67%;background:linear-gradient(90deg,var(--amber),#e8943a)"></div></div>
+            <div class="sb-row"><span>Mathematics</span><span class="sb-pct blue">91%</span></div>
+            <div class="sb"><div class="sb-fill" style="--w:91%;background:linear-gradient(90deg,var(--blue),var(--blue2))"></div></div>
+          </div>
+        </div>
+        <div class="hc">
+          <div class="hc-icon" style="background:rgba(26,110,245,.2)">&#127942;</div>
+          <h4>All India Rank</h4>
+          <p class="hc-big">#842</p>
+          <p>Top 5% nationwide</p>
+        </div>
+        <div class="hc">
+          <div class="hc-icon" style="background:rgba(255,96,88,.15)">&#9889;</div>
+          <h4>Live Now</h4>
+          <p>JEE Mains Mock<br>847 students online</p>
+        </div>
+        <div class="hc">
+          <div class="hc-icon" style="background:rgba(255,184,48,.15)">&#127919;</div>
+          <h4>Accuracy</h4>
+          <p class="hc-big">78.4%</p>
+          <p>&#8593; 6% this week</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FEATURES SECTION
+  ═══════════════════════════════════════ -->
+  <section class="features" id="features">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="lbl">Why TestAce</span>
+        <h2 class="sec-title">Everything You Need to Succeed</h2>
+        <p class="sec-sub">Designed by top educators and powered by AI to give you the most effective exam preparation experience.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="fc">
+          <div class="fc-icon" style="background:#e8f1fe">&#128187;</div>
+          <h3>Real Exam Simulation</h3>
+          <p>Exact replica of official exam interfaces with same timer, layout, question pattern and negative marking.</p>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:var(--teal-pale)">&#128200;</div>
+          <h3>Instant Results &amp; Analytics</h3>
+          <p>AI-driven analysis of your performance with topic-wise insights, time management stats and improvement tips.</p>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:#fff4e6">&#129351;</div>
+          <h3>All India Rank</h3>
+          <p>Compare against lakhs of students and track your national standing in real time after every test.</p>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:#f0eaff">&#128218;</div>
+          <h3>Subject-wise Tests</h3>
+          <p>Focused tests for every subject and topic so you can identify and fix weak areas systematically.</p>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:#fff0f0">&#128196;</div>
+          <h3>PYQ Practice</h3>
+          <p>Extensive library of previous year questions for JEE, NEET, UPSC, SSC and other competitive exams.</p>
+        </div>
+        <div class="fc">
+          <div class="fc-icon" style="background:#e6fff9">&#127919;</div>
+          <h3>Live Quizzes</h3>
+          <p>Compete in real-time with thousands of students in timed live quizzes with live leaderboards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       TEST SECTION
+  ═══════════════════════════════════════ -->
+  <section class="tests" id="tests">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="lbl">Test Section</span>
+        <h2 class="sec-title">Choose Your Test Format</h2>
+        <p class="sec-sub">From full-length mocks to quick chapter quizzes — pick the format that fits your preparation stage.</p>
+      </div>
+      <div class="tc-grid">
+        <div class="tc">
+          <div class="tc-top">
+            <span class="tc-badge badge-blue">Full Length</span>
+            <h3>Full-Length Mock Tests</h3>
+            <p>Complete 3-hour simulation matching the real exam pattern with all sections and subjects included.</p>
+            <div class="tc-meta">
+              <span>180 Mins</span>
+              <span>90 Questions</span>
+              <span>300 Marks</span>
+            </div>
+          </div>
+          <div class="tc-bot">
+            <div><div class="lbl2">Available Tests</div><strong>240+ Tests</strong></div>
+            <a href="#" class="btn btn-outline btn-sm">Start Test &#8594;</a>
+          </div>
+        </div>
+        <div class="tc">
+          <div class="tc-top">
+            <span class="tc-badge badge-teal">Subject-wise</span>
+            <h3>Subject-wise Tests</h3>
+            <p>Focused tests for Physics, Chemistry, Maths and Biology with instant AI feedback.</p>
+            <div class="tc-meta">
+              <span>60 Mins</span>
+              <span>30 Questions</span>
+              <span>120 Marks</span>
+            </div>
+          </div>
+          <div class="tc-bot">
+            <div><div class="lbl2">Available Tests</div><strong>580+ Tests</strong></div>
+            <a href="#" class="btn btn-outline btn-sm">Start Test &#8594;</a>
+          </div>
+        </div>
+        <div class="tc">
+          <div class="tc-top">
+            <span class="tc-badge badge-amber">Chapter-wise</span>
+            <h3>Chapter-wise Tests</h3>
+            <p>Targeted chapter quizzes to master individual topics and build conceptual foundations.</p>
+            <div class="tc-meta">
+              <span>20 Mins</span>
+              <span>15 Questions</span>
+              <span>60 Marks</span>
+            </div>
+          </div>
+          <div class="tc-bot">
+            <div><div class="lbl2">Available Tests</div><strong>1,200+ Tests</strong></div>
+            <a href="#" class="btn btn-outline btn-sm">Start Test &#8594;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       LIVE QUIZZES SECTION
+  ═══════════════════════════════════════ -->
+  <section class="live" id="live">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="lbl lbl-teal">Live Quizzes</span>
+        <h2 class="sec-title white">Compete in Real-Time</h2>
+        <p class="sec-sub muted">Join thousands of students in live, timed quizzes and climb the national leaderboard.</p>
+      </div>
+      <div class="qz-grid">
+        <div class="qc">
+          <div class="live-pill">&#128308; Live Now</div>
+          <h3>JEE Mains – Full Mock #14</h3>
+          <div class="qsub">Complete paper · Physics + Chemistry + Maths</div>
+          <div class="timer" id="t1">01:24:38</div>
+          <div class="qc-foot">
+            <span class="ppl">1,247 students joined</span>
+            <a href="#" class="btn btn-teal btn-sm">Join Live Quiz</a>
+          </div>
+        </div>
+        <div class="qc">
+          <div class="live-pill">&#128308; Live Now</div>
+          <h3>NEET Biology Sprint</h3>
+          <div class="qsub">60 questions · Botany + Zoology · 60 minutes</div>
+          <div class="timer" id="t2">00:47:12</div>
+          <div class="qc-foot">
+            <span class="ppl">893 students joined</span>
+            <a href="#" class="btn btn-teal btn-sm">Join Live Quiz</a>
+          </div>
+        </div>
+        <div class="qc">
+          <div class="live-pill up-pill">&#128336; Upcoming</div>
+          <h3>UPSC Prelims GS Paper I</h3>
+          <div class="qsub">100 questions · General Studies · 2 hours</div>
+          <div class="timer timer-amber" id="t3">02:15:00</div>
+          <div class="qc-foot">
+            <span class="ppl">342 registered</span>
+            <a href="#" class="btn btn-reminder btn-sm">Set Reminder</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       PYQ PAPERS SECTION
+  ═══════════════════════════════════════ -->
+  <section class="pyq" id="pyq">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="lbl">PYQ Papers</span>
+        <h2 class="sec-title">Previous Year Question Papers</h2>
+        <p class="sec-sub">Practice with authentic papers from top competitive exams. Understand patterns, boost accuracy.</p>
+      </div>
+      <div class="pyq-grid">
+        <div class="pc">
+          <div class="pc-icon" style="background:#e8f1fe">&#9879;&#65039;</div>
+          <h3>JEE Mains</h3>
+          <div class="yrs">2015&#8211;2024 &middot; 200+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+        <div class="pc">
+          <div class="pc-icon" style="background:#e6fff9">&#129516;</div>
+          <h3>NEET UG</h3>
+          <div class="yrs">2013&#8211;2024 &middot; 120+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+        <div class="pc">
+          <div class="pc-icon" style="background:#fff0e6">&#127981;</div>
+          <h3>UPSC CSE</h3>
+          <div class="yrs">2010&#8211;2024 &middot; 90+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+        <div class="pc">
+          <div class="pc-icon" style="background:#f0eaff">&#128208;</div>
+          <h3>JEE Advanced</h3>
+          <div class="yrs">2012&#8211;2024 &middot; 60+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+        <div class="pc">
+          <div class="pc-icon" style="background:#fff4e6">&#128203;</div>
+          <h3>SSC CGL</h3>
+          <div class="yrs">2016&#8211;2024 &middot; 150+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+        <div class="pc">
+          <div class="pc-icon" style="background:#fff0f0">&#127891;</div>
+          <h3>GATE</h3>
+          <div class="yrs">2014&#8211;2024 &middot; 80+ Papers</div>
+          <div class="pc-btns">
+            <a href="#" class="btn btn-outline btn-sm">Practice Now</a>
+            <a href="#" class="btn btn-dl btn-sm">Download</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       PRICING / ENROLL SECTION
+  ═══════════════════════════════════════ -->
+  <section class="pricing" id="pricing">
+    <div class="wrap">
+      <div class="sec-h">
+        <span class="lbl">Enroll in Test Series</span>
+        <h2 class="sec-title">Simple, Transparent Pricing</h2>
+        <p class="sec-sub">Choose the plan that matches your preparation goals. Cancel anytime with no questions asked.</p>
+      </div>
+      <div class="pr-grid">
+        <!-- Basic -->
+        <div class="prc">
+          <div class="tier">Basic</div>
+          <div class="price"><sup>&#8377;</sup>0<span>/mo</span></div>
+          <div class="period">Free forever, no card needed</div>
+          <div class="divider"></div>
+          <ul class="pf">
+            <li>5 Full-Length Tests / month</li>
+            <li>20 Chapter-wise Tests</li>
+            <li>Basic Analytics Dashboard</li>
+            <li>PYQ Access (2 years)</li>
+            <li class="off">All India Rank</li>
+            <li class="off">Live Quizzes Access</li>
+            <li class="off">AI Performance Insights</li>
+          </ul>
+          <a href="#" class="btn enroll-btn enroll-o">Enroll Now</a>
+        </div>
+        <!-- Standard (Popular) -->
+        <div class="prc pop">
+          <div class="pop-badge">&#11088; Most Popular</div>
+          <div class="tier">Standard</div>
+          <div class="price"><sup>&#8377;</sup>299<span>/mo</span></div>
+          <div class="period">Billed monthly &middot; Save 20% annually</div>
+          <div class="divider"></div>
+          <ul class="pf">
+            <li>Unlimited Full-Length Tests</li>
+            <li>Unlimited Chapter Tests</li>
+            <li>Advanced Analytics</li>
+            <li>PYQ Access (10 years)</li>
+            <li>All India Rank</li>
+            <li>Live Quizzes Access</li>
+            <li class="off">AI Performance Insights</li>
+          </ul>
+          <a href="#" class="btn enroll-btn enroll-p">Enroll Now</a>
+        </div>
+        <!-- Premium -->
+        <div class="prc">
+          <div class="tier">Premium</div>
+          <div class="price"><sup>&#8377;</sup>599<span>/mo</span></div>
+          <div class="period">Billed monthly &middot; Save 25% annually</div>
+          <div class="divider"></div>
+          <ul class="pf">
+            <li>Everything in Standard</li>
+            <li>AI Performance Insights</li>
+            <li>Personalised Study Plan</li>
+            <li>Complete PYQ Library</li>
+            <li>Priority Live Quiz Access</li>
+            <li>Expert Doubt Resolution</li>
+            <li>Offline Download Access</li>
+          </ul>
+          <a href="#" class="btn enroll-btn enroll-o">Enroll Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════ -->
+  <footer>
+    <div class="wrap">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a href="#" class="logo">
+            <div class="logo-ic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" width="20" height="20">
+                <polygon points="12 2 2 7 12 12 22 7"/>
+                <polyline points="2 17 12 22 22 17"/>
+                <polyline points="2 12 12 17 22 12"/>
+              </svg>
+            </div>
+            <span class="logo-nm">Test<em>Ace</em></span>
+          </a>
+          <p class="ft-about">India's most trusted mock test platform. Helping lakhs of students crack competitive exams with smart preparation tools since 2019.</p>
+          <div class="socials">
+            <em class="si" title="Twitter">X</em>
+            <em class="si" title="Instagram">&#9711;</em>
+            <em class="si" title="YouTube">&#9654;</em>
+            <em class="si" title="Telegram">&#8593;</em>
+            <em class="si" title="LinkedIn">in</em>
+          </div>
+        </div>
+        <div class="ft-col">
+          <h4>Platform</h4>
+          <ul class="ft-ul">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tests">Test Section</a></li>
+            <li><a href="#live">Live Quizzes</a></li>
+            <li><a href="#pyq">PYQ Papers</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4>Company</h4>
+          <ul class="ft-ul">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <h4>Stay Updated</h4>
+          <p class="nl-desc">Get exam alerts, new test launches, and study tips in your inbox.</p>
+          <div class="nl-form">
+            <input type="email" class="nl-input" placeholder="your@email.com">
+            <button class="nl-btn">Subscribe</button>
+          </div>
+          <p class="nl-note">No spam. Unsubscribe anytime.</p>
+        </div>
+      </div>
+      <div class="ft-bot">
+        <p>&#169; 2025 TestAce Technologies Pvt. Ltd. All rights reserved.</p>
+        <div class="ft-bot-links">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+          <a href="#">Support</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
